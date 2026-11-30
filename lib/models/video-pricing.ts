@@ -19,10 +19,27 @@ export type VideoRoutePrice = {
   price_tiers_usd_per_second?: VideoPriceTier[];
 };
 
+/** Conditional price component: `when` lists the request parameters it applies to. */
+export type VideoPriceComponent = {
+  unit?: string;
+  when?: Record<string, string | number | boolean | null | undefined>;
+  public_price_usd?: VideoPriceValue;
+  enabled?: boolean;
+};
+
+export type ConditionalVideoPricing = {
+  components?: VideoPriceComponent[];
+  defaults?: Record<string, unknown>;
+  required_parameters?: string[];
+  supported_seconds?: number[];
+  resolution_values?: string[];
+};
+
 export type VideoPricing = {
   billing_strategy?: "provider_quote";
   static_price_role?: "catalog_fallback";
   route_prices_usd_per_second?: VideoRoutePrice[];
+  video_pricing?: ConditionalVideoPricing | null;
 };
 
 export type ProviderQuoteModel = {
@@ -86,7 +103,7 @@ export type VideoPriceOption = {
 };
 
 type FlatVideoRate = {
-  requestLabel: string;
+  requestLabel?: string;
   resolution?: string;
   features: string[];
   price: string;
@@ -142,8 +159,51 @@ function tierFeatures(tier: VideoPriceTier): string[] {
   return features.filter((feature): feature is string => Boolean(feature));
 }
 
+export function normalizeResolution(value: unknown): string | null {
+  if (typeof value !== "string" && typeof value !== "number") return null;
+  const text = String(value).trim();
+  if (!text) return null;
+  return /^\d+p$/i.test(text) ? text.toLowerCase() : text;
+}
+
+function booleanParam(value: unknown): boolean | null {
+  if (value === true || value === "true") return true;
+  if (value === false || value === "false") return false;
+  return null;
+}
+
+/** Enabled per-second components of the conditional `video_pricing` format. */
+export function videoPriceComponents(pricing: VideoPricing | null | undefined): VideoPriceComponent[] {
+  return (pricing?.video_pricing?.components ?? []).filter((component) => {
+    if (!component || component.enabled === false) return false;
+    const unit = component.unit?.toLowerCase();
+    return (!unit || unit === "second" || unit === "seconds") && priceValue(component.public_price_usd) !== null;
+  });
+}
+
+function componentRate(component: VideoPriceComponent): FlatVideoRate {
+  const when = component.when ?? {};
+  const features: string[] = [];
+  let resolution: string | undefined;
+  for (const [key, value] of Object.entries(when)) {
+    if (key === "resolution" || key === "size") {
+      resolution = normalizeResolution(value) ?? undefined;
+      continue;
+    }
+    const flag = booleanParam(value);
+    if ((key === "audio" || key === "sound") && flag !== null) {
+      features.push(`Audio ${flag ? "on" : "off"}`);
+      continue;
+    }
+    const feature = featureLabel(key, flag ?? value);
+    if (feature) features.push(feature);
+  }
+  return { resolution, features, price: priceValue(component.public_price_usd) as string };
+}
+
 function flattenVideoRates(pricing: VideoPricing | null | undefined): FlatVideoRate[] {
-  return (pricing?.route_prices_usd_per_second ?? []).flatMap((route) => {
+  const componentRates = videoPriceComponents(pricing).map(componentRate);
+  return [...componentRates, ...(pricing?.route_prices_usd_per_second ?? []).flatMap((route) => {
     const tiers = route.price_tiers_usd_per_second ?? [];
     if (!tiers.length) {
       const price = priceValue(route.public_price_usd_per_second);
@@ -161,7 +221,7 @@ function flattenVideoRates(pricing: VideoPricing | null | undefined): FlatVideoR
         price,
       }];
     });
-  });
+  })];
 }
 
 function unique(values: string[]): string[] {
@@ -175,8 +235,9 @@ export function videoPriceOptions(pricing: VideoPricing | null | undefined): Vid
   for (const rate of rates) {
     const key = [rate.price, rate.resolution ?? "", ...rate.features].join("|");
     const existing = byConfiguration.get(key);
-    if (existing) existing.requestLabels = unique([...existing.requestLabels, rate.requestLabel]);
-    else byConfiguration.set(key, { ...rate, requestLabels: [rate.requestLabel] });
+    const labels = rate.requestLabel ? [rate.requestLabel] : [];
+    if (existing) existing.requestLabels = unique([...existing.requestLabels, ...labels]);
+    else byConfiguration.set(key, { ...rate, requestLabels: labels });
   }
 
   const byResolution = new Map<string, { price: string; requestLabels: string[]; resolutions: string[]; features: string[] }>();
@@ -203,4 +264,75 @@ export function videoPriceOptions(pricing: VideoPricing | null | undefined): Vid
 export function startingVideoPrice(pricing: VideoPricing | null | undefined): string | null {
   const prices = videoPriceOptions(pricing).map((option) => option.price);
   return prices.length ? prices.reduce((minimum, price) => Number(price) < Number(minimum) ? price : minimum) : null;
+}
+
+export type VideoSpec = { label: "Duration" | "Resolution" | "Audio"; value: string };
+
+type VideoSpecModel = {
+  pricing?: VideoPricing | null;
+  capabilities?: { supported_seconds?: unknown; supported_sizes?: unknown } | null;
+};
+
+function numberList(value: unknown): number[] {
+  return Array.isArray(value) ? value.filter((item): item is number => typeof item === "number" && Number.isFinite(item) && item > 0) : [];
+}
+
+function stringList(value: unknown): string[] {
+  return Array.isArray(value) ? value.filter((item): item is string => typeof item === "string" && item.trim() !== "") : [];
+}
+
+export function formatDurations(seconds: number[]): string | null {
+  const values = [...new Set(seconds)].sort((left, right) => left - right);
+  if (!values.length) return null;
+  if (values.length === 1) return `${values[0]}s`;
+  const contiguous = values.every((value, index) => index === 0 || value - values[index - 1] === 1);
+  return contiguous || values.length > 4 ? `${values[0]}–${values[values.length - 1]}s` : `${values.join(", ")}s`;
+}
+
+function resolutionRank(value: string): number {
+  const progressive = /^(\d+)p$/i.exec(value);
+  if (progressive) return Number(progressive[1]);
+  const dimensions = /^(\d+)\s*[x×]\s*(\d+)$/i.exec(value);
+  if (dimensions) return Math.min(Number(dimensions[1]), Number(dimensions[2]));
+  return Number.MAX_SAFE_INTEGER;
+}
+
+/** Short, card-sized facts about a video model: durations, sizes and audio support. */
+export function videoSpecs(model: VideoSpecModel): VideoSpec[] {
+  const pricing = model.pricing ?? undefined;
+  const conditional = pricing?.video_pricing ?? undefined;
+  const components = videoPriceComponents(pricing);
+  const specs: VideoSpec[] = [];
+
+  const seconds = numberList(model.capabilities?.supported_seconds);
+  const duration = formatDurations(seconds.length ? seconds : numberList(conditional?.supported_seconds));
+  if (duration) specs.push({ label: "Duration", value: duration });
+
+  const resolutions = unique(
+    [
+      ...stringList(model.capabilities?.supported_sizes),
+      ...stringList(conditional?.resolution_values),
+      ...components.map((component) => component.when?.resolution ?? component.when?.size),
+      ...(pricing?.route_prices_usd_per_second ?? []).flatMap((route) =>
+        (route.price_tiers_usd_per_second ?? []).map((tier) => tier.resolution ?? tier.size)
+      ),
+    ]
+      .map(normalizeResolution)
+      .filter((value): value is string => Boolean(value))
+  ).sort((left, right) => resolutionRank(left) - resolutionRank(right) || left.localeCompare(right));
+  if (resolutions.length) specs.push({ label: "Resolution", value: resolutions.join(" / ") });
+
+  const audioFlags = new Set(
+    [
+      ...components.map((component) => booleanParam(component.when?.audio ?? component.when?.sound)),
+      ...(pricing?.route_prices_usd_per_second ?? []).flatMap((route) =>
+        (route.price_tiers_usd_per_second ?? []).map((tier) => (typeof tier.sound === "boolean" ? tier.sound : null))
+      ),
+    ].filter((flag): flag is boolean => flag !== null)
+  );
+  if (audioFlags.size === 2) specs.push({ label: "Audio", value: "Optional" });
+  else if (audioFlags.has(true)) specs.push({ label: "Audio", value: "Included" });
+  else if (audioFlags.has(false)) specs.push({ label: "Audio", value: "None" });
+
+  return specs;
 }

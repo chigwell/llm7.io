@@ -4,7 +4,6 @@ import HeroSection from "@/components/HeroSection";
 import Navigation from "@/components/Navigation";
 import EcosystemLogoCarousel from "@/components/EcosystemLogoCarousel";
 import ModelShowcase from "@/components/ModelShowcase";
-import ChatExample from "@/components/ChatExample";
 import Disclaimer from "@/components/Disclaimer";
 import LiveUsageFlowSection from "@/components/LiveUsageFlowSection";
 import ConsoleAnimation from "@/components/CodeExample";
@@ -17,7 +16,6 @@ export default function Home() {
       <HeroSection />
       <EcosystemLogoCarousel />
       <ConsoleAnimation />
-      <ChatExample />
       <FeaturedComponent />
       <ModelShowcase />
       <LiveUsageFlowSection />

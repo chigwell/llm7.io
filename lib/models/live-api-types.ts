@@ -1,4 +1,4 @@
-import type { VideoRoutePrice } from "./video-pricing";
+import type { ConditionalVideoPricing, VideoRoutePrice } from "./video-pricing";
 
 export type ApiModel = {
   id: string;
@@ -22,6 +22,7 @@ export type ApiModel = {
     };
     minimum_request_price_usd?: number;
     route_prices_usd_per_second?: VideoRoutePrice[];
+    video_pricing?: ConditionalVideoPricing | null;
     currency?: string;
     unit?: string;
   };

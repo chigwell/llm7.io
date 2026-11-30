@@ -50,10 +50,6 @@ export default function Navigation() {
       link: "#models",
     },
     {
-      name: "Chat",
-      link: "https://llm7.chat",
-    },
-    {
       name: "Example",
       link: "#example",
     },

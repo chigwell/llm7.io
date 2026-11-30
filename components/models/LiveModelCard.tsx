@@ -197,6 +197,17 @@ export function ModelCard({ model, availability }: { model: PayModel; availabili
         ))}
       </div>
 
+      {model.videoSpecs?.length ? (
+        <div className={cn("mt-3 grid gap-2 text-sm", model.videoSpecs.length >= 3 ? "grid-cols-3" : model.videoSpecs.length === 2 ? "grid-cols-2" : "grid-cols-1")}>
+          {model.videoSpecs.map((spec) => (
+            <div key={spec.label} className="min-w-0 rounded-lg border border-border/50 bg-background/60 p-2">
+              <div className="text-[11px] text-muted-foreground">{spec.label}</div>
+              <div className="mt-1 break-words text-xs font-semibold">{spec.value}</div>
+            </div>
+          ))}
+        </div>
+      ) : null}
+
       {model.videoPricing ? <VideoPricingBreakdown pricing={model.videoPricing} compact /> : null}
       {model.providerQuote ? <p className="mt-2 text-xs text-muted-foreground">{model.providerQuoteHasTypical ? "Recent reference for a 720p image-to-video request. " : ""}Billed at actual provider cost with no LLM7 markup; the final charge varies with request parameters and provider usage.</p> : null}
 

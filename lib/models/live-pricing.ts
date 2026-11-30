@@ -7,7 +7,9 @@ import {
   providerQuoteTypical,
   startingVideoPrice,
   videoPriceOptions,
+  videoSpecs,
   type VideoPricing,
+  type VideoSpec,
 } from "./video-pricing";
 
 export type PayModel = {
@@ -25,6 +27,7 @@ export type PayModel = {
   }>;
   minimumRequestPrice?: string;
   videoPricing?: VideoPricing;
+  videoSpecs?: VideoSpec[];
   providerQuote?: boolean;
   providerQuoteHasTypical?: boolean;
   usageBasedOnly?: boolean;
@@ -238,6 +241,7 @@ export function transformApiModel(model: ApiModel): PayModel {
     providerQuote,
     providerQuoteHasTypical: Boolean(providerQuoteTypical(model.id)),
     videoPricing: hasVideoPricing ? model.pricing : undefined,
+    videoSpecs: isVideoModel(model) ? videoSpecs(model) : undefined,
     minimumRequestPrice:
       typeof model.pricing?.minimum_request_price_usd === "number"
         ? formatUsd(model.pricing.minimum_request_price_usd)

@@ -205,14 +205,6 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="https://llm7.chat"
-                  className="text-muted-foreground hover:text-foreground transition-colors"
-                >
-                  Chat
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="https://dash.llm7.io"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                 >
