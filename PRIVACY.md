@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 19 November 2026
+**Last updated:** 30 November 2026
 
 This Privacy Policy explains how **LLM7.io** (“we”, “us”, “our”) collects and processes your personal data when you use our educational and research-oriented website and API, including `dash.llm7.io`. We operate from the United Kingdom and comply with the **UK GDPR** and, where applicable, the **EU GDPR**. Access to the API requires an **API token** issued via `dash.llm7.io`.
 
@@ -31,6 +31,10 @@ This Privacy Policy explains how **LLM7.io** (“we”, “us”, “our”) col
 
 **Referral Programme**
 - If you opt in after opening a referral link, we store the referral code in browser local storage and a first-party `.llm7.io` cookie for **30 days**. If you create a new account during that period, we record the relationship between the referrer and the new account, the registration time, successful referred top-ups, and promotional credits awarded.
+
+**Service interaction data**
+- Prompts, messages, model responses, tool interactions, feedback, and associated technical metadata (e.g., model, timestamps, token counts, request parameters) generated through use of the Service, including for the creation of anonymised datasets (see Sections 3 and 7).
+- Please do not include special category data or other sensitive personal data in prompts or files unless it is necessary for your lawful use of the Service.
 
 We do **not** intentionally collect special category data. We do **not** sell personal data.
 
@@ -127,6 +131,9 @@ requirements should be reviewed before this analytics configuration is deployed.
 - **Optional product analytics and advertising measurement** (understand feature use and attribute successful paid top-ups to ads).
   *Legal basis:* **Consent**. The choices are independent and can be withdrawn in the footer preferences.
 
+- **Research, technology development, and dataset creation** (processing eligible Service interaction data to create anonymised datasets for research, evaluation, benchmarking, artificial intelligence and machine learning development, and commercial data products).
+  *Legal basis:* **Legitimate interests** (Art. 6(1)(f)) — our interest in improving and developing the Service and related technologies and in creating and commercialising anonymised data products. Raw interaction data is kept only for the short period described in Section 7, after which only data that no longer identifies you is retained. You may object to this processing under Art. 21 (see Section 8).
+
 - **Legal compliance** (e.g., responding to lawful requests).  
   *Legal basis:* **Legal obligation** (Art. 6(1)(c)).
 
@@ -155,7 +162,12 @@ Data may be transferred internationally. We rely on appropriate safeguards (e.g.
 We share personal data only with:
 - **Service providers/Processors** (primarily Cloudflare) strictly to operate the service, PostHog for optional product analytics, and Google and OpenAI for the measurement described above; and
 - **Payment processors, card networks, banks, financial institutions, fraud-prevention services, and other parties involved in payment processing or fraud prevention**, where necessary to process payments, investigate disputes, prevent abuse, or protect the service and affected parties; and
-- **Public authorities, courts, regulators, law enforcement, and other competent bodies** if required by law or where we reasonably believe disclosure is necessary and lawful to report, prevent, investigate, or respond to fraud, unauthorised payment activity, security incidents, or other unlawful activity.
+- **Public authorities, courts, regulators, law enforcement, and other competent bodies** if required by law or where we reasonably believe disclosure is necessary and lawful to report, prevent, investigate, or respond to fraud, unauthorised payment activity, security incidents, or other unlawful activity; and
+- **Business transfers:** in connection with a merger, acquisition, restructuring, change of ownership, or sale of business assets, relevant information may be transferred to a prospective or actual successor, subject to appropriate safeguards and applicable law.
+
+**Anonymised and aggregated data**
+
+We may share, license, distribute, commercialise, or transfer genuinely anonymised and aggregated datasets with third parties for research, technology development, analytics, artificial intelligence training, and other lawful commercial purposes. Such datasets do not constitute personal data under applicable data protection law.
 
 ---
 
@@ -173,6 +185,8 @@ We do **not** sell personal data.
 
 - **Email & account data:** retained while your account exists.  
 - **Token/usage logs:** retained only as necessary to operate, secure, and account for the service.  
+- **Raw Service interaction data** (prompts, responses, and associated metadata before anonymisation): retained for up to **1 day** for technical audit, troubleshooting, and anonymisation, after which it is deleted or anonymised.  
+- **Anonymised datasets:** genuinely anonymised datasets that no longer constitute personal data may be retained **indefinitely** for research, analytical, technological, and commercial purposes. Account deletion does not affect data that has already been anonymised.  
 - **Deletion:** upon verified request or account deletion, we aim to delete or anonymise personal data within **30 days**; residual backups are purged within **up to 90 days**.
 
 ---

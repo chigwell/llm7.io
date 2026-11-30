@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated: 19 November 2026**
+**Last updated: 30 November 2026**
 
 Thank you for using **LLM7.io** (the **“Service”**). By accessing or using the Service, you agree to these Terms of Service (the **“Terms”**). If you do not accept all of the Terms, do not use the Service.
 
@@ -72,11 +72,16 @@ We may suspend or terminate access for suspected violations.
 
 -----
 
-## 6\. Your content and IP
+## 6\. User content, intellectual property, and derived data
 
-  - You retain all rights to **prompts** and **outputs** you lawfully supply or receive.
-  - You grant us a **non-exclusive licence** to process your prompts/outputs **solely** to operate, secure, troubleshoot, and improve the Service (including safety systems), as described in Section 7.
-  - You must ensure you have rights to the content you submit and that it does not infringe third-party rights.
+  - You retain any rights you lawfully hold in the content you submit to or receive through the Service, including prompts, messages, files, and model outputs (**"User Content"**).
+  - You grant us a **worldwide, royalty-free, non-exclusive licence** to process User Content for the operation, maintenance, security, improvement, development, evaluation, and research of the Service and related technologies, subject to applicable law and our Privacy Policy.
+  - Where lawfully permitted, we may create aggregated, anonymised, statistical, and other non-identifying datasets derived from interactions with the Service (**"Derived Data"**).
+  - We retain all rights and interests we lawfully acquire in Derived Data, including datasets, compilations, analytics, benchmarks, and related intellectual property.
+  - We may retain, use, develop, commercialise, license, distribute, and transfer Derived Data for research, analytics, artificial intelligence and machine learning development, and other lawful commercial purposes.
+  - Rights granted under this section may be transferred or sublicensed to the extent necessary for these permitted purposes.
+  - You must ensure that you have the necessary rights to submit User Content and that its submission does not infringe third-party rights. You should not submit special category data or other sensitive personal data unless it is necessary for your lawful use of the Service.
+  - Nothing in this section limits your statutory data protection rights or grants us ownership of third-party intellectual property.
 
 -----
 
@@ -84,9 +89,9 @@ We may suspend or terminate access for suspected violations.
 
 Our privacy practices are described in **[PRIVACY.md](./PRIVACY.md)**, which is **incorporated by reference** into these Terms.
 
-  - We process minimal personal data necessary to provide and protect the Service (e.g., email via Google OAuth, token/usage data, security logs).
+  - We process personal data needed to provide and protect the Service (e.g., email via Google OAuth, token/usage data, security logs) and Service interaction data (e.g., prompts, model responses, and associated technical metadata) for the purposes described in Section 6 and PRIVACY.md.
   - We use Cloudflare as our processor for hosting, storage, networking, and security as described in PRIVACY.md.
-  - We **do not sell** personal data.
+  - We **do not sell** personal data. This does not preclude the use, commercialisation, licensing, distribution, or transfer of genuinely anonymised or aggregated information that does not constitute personal data under applicable data protection law, as described in Section 6.
   - Retention and your rights (access, deletion, objection, etc.) are set out in PRIVACY.md.
 
 -----
@@ -140,7 +145,7 @@ You agree to **defend, indemnify, and hold harmless** us and our contributors fr
   * Where we restrict, suspend, or terminate access because of detected or reasonably suspected fraud, unauthorised payment activity, sanctions evasion, or serious abuse, our decision may be final and we are not required to provide reinstatement, compensation, technical details about our detection systems, or an internal appeal process, except where applicable law requires otherwise.
   * Where permitted or required by law, we may preserve relevant information and disclose or report suspected fraud, unauthorised payment activity, or other unlawful activity to law enforcement, courts, regulators, payment processors, card networks, banks, financial institutions, fraud-prevention services, and other competent authorities or affected parties.
   * Access may be limited or permanently withdrawn **without notice or compensation**.
-  * Upon termination, your right to use the Service ceases immediately; sections that by their nature should survive (e.g., 6–12, 15) will continue to apply.
+  * Upon termination, your right to use the Service ceases immediately; sections that by their nature should survive (e.g., 6–12, 15, and 18) will continue to apply.
   * **Monitoring and Abuse:** We reserve the right to monitor usage patterns to detect **abuse** or **technical misuse** of the Service. This includes, but is not limited to, sending high-entropy, pseudo-random, or nonsensical inputs that appear intended to overload, disrupt, or degrade the Service performance without a legitimate purpose. If we determine, in our sole discretion, that you are engaging in such abusive behavior, we may **suspend or terminate** your access immediately. In the event of termination for **misuse** or **breach** of this section, you forfeit any prepaid fees, and **no refund** will be issued, subject to applicable law.
 
 -----
@@ -198,7 +203,17 @@ These Terms and any dispute or claim (including non-contractual disputes) are go
 
 -----
 
-## 18. Contact
+## 18. Assignment and business transfers
+
+We may assign or transfer these Terms and our rights and obligations under them, in whole or in part, in connection with a merger, acquisition, restructuring, change of ownership, sale of assets, or other business transaction, subject to applicable law.
+
+Such a transaction may include the transfer of the Service, its infrastructure, intellectual property, databases, lawfully held datasets, Derived Data, and associated contractual rights.
+
+Any transfer of personal data remains subject to applicable data protection law and our Privacy Policy. Nothing in this section affects your mandatory statutory rights.
+
+-----
+
+## 19. Contact
 
 **LLM7.io** Email: **[support@llm7.io](mailto:support@llm7.io)**
 
