@@ -1,72 +1,72 @@
 {
   "/models/features/tool-calling/": {
-    "fingerprint": "a9e32ed65f384f34ac41caaaa2818266ba2352cf16c76fb5f702414a02a7b4b7",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "5cc7ec1f01dd079f1d7ae20c6cfd49a5804b10e18704eaac5ee2b5f9493c8e9e",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/features/vision/": {
-    "fingerprint": "175c99214313443ab76fc73e56051cc4d0b3ecf588742e1177b107474996cfb7",
-    "lastmod": "2026-12-03T09:08:26.195Z",
+    "fingerprint": "03f6c23f50289633b770feb82f53eed3e2a28dd11bce710a99ec88cf2ea93f62",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/features/long-context/": {
-    "fingerprint": "38f17097a02df665b5e5705eb722e4ccc39ab1133ad24fcb51254c7b27ccde59",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "c73bf5d5307910e1405b1b0fa171705bc58eae3356cb797727e5cd7c42733e73",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/features/json-mode/": {
-    "fingerprint": "b1044a4dcd60c8e6d71d29b1bd83e3c4369a6a4556e28a67e509f470e4a41bb2",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "5225bf422cd6897907d3a8184f044a3fcfe4c6179cd6f6af2dddce0144bf9989",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/features/streaming/": {
-    "fingerprint": "8534578047c78215a8a1b4422e75e58fdc644a1534fb71ac96ffbad9694f024a",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "1822a5aef9b22164a3890a2236aaa0fc3d4809f3d42f1e9d8fc97e8be5478ee9",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/features/reasoning/": {
-    "fingerprint": "4fb65286671acfba80bb8a764c41aa8aaedb53b915ff33bf6365a1bea82fcdac",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "50570cf4d2c380c84c6f770fb806f549bb89cbc58f81b684a3fde41a98ffad4a",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/integrations/hermes-agent/": {
-    "fingerprint": "2c1b9fdd2936919559348471b8bd9f5cc7caa42c4871e3d6fb314490de249e18",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "68eb4ffc53f1215777dba084ae6f6724dfc579652d11c91d65176f9912764034",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/integrations/openclaw/": {
-    "fingerprint": "4cafbac2b56ad1ea178324d1d7a1ccf49b3f51e8acc00244386c95743d77ad2d",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "f149d40558fb5a1371a4402f943161da29a01fa2b56ed2bebbf44a471d143d42",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/integrations/n8n/": {
-    "fingerprint": "a92cf6a3e8f89011946c5559d80f5b76e652160c143a6836cc0eee74f328e0f8",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "4f7b11a09a0aa6e539cbb429e7d8f562d5f2ee1c37229e887993824ac83337c8",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/integrations/langchain/": {
-    "fingerprint": "a51edf3e12d5808ab0fb4db812025c923dba5383517b501932e12ece0c78b5bd",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "8eb406274d2b2c3dbdb538792c4cae13042ead52364091f83d201ffffe311f05",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/integrations/vercel-ai-sdk/": {
-    "fingerprint": "9aec674f9da6618ca9e3ad54b1205d597f4635c73c511f784c9840635b4e6e00",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "b668b2e0d1ed44b8ed030f8a475518ce5387e97bda8893dc5cb78314da6c12fa",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/cost-calculator/customer-support/": {
-    "fingerprint": "27b8ab5dca8710a794802490265165ab22d8500d8f02371c5faa2aa0f4c30886",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "b6232945e9b021d432c2ab61a4b49626c8a2228165b0ac6d43c982c72c9981a7",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/cost-calculator/document-processing/": {
-    "fingerprint": "b0d10ab2625a7812e09b1a6b1820462964963e216bd1c15b02a2ef3810b14025",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "85fd2f9b546a780f1267da875bf965523283da7f54b8a74049fb780edf344149",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/cost-calculator/json-extraction/": {
-    "fingerprint": "16875b5d78192ee14e28b9aed04984fc12d8e1c6150935f2a56113b83fa41f82",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "c0e1813891f1793813e3cc3d503c9dbae9263922473f5cd814d26dd5aefe6fc7",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/bytedance-seed-2-0-mini/alternatives/": {
@@ -75,8 +75,8 @@
     "indexable": true
   },
   "/models/deepseek-v4-flash-0731-d2d1a591/alternatives/": {
-    "fingerprint": "1459061fcff15fa7b006143f09d3a931809f8a46495fdb329f9eebe48eb519b6",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "b015dd18bb8dd984d8b5f81bda4679a140390f9398bcc3ae9005b89ce1fe35f5",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/deepseek-v4-1-flash/alternatives/": {
@@ -85,18 +85,18 @@
     "indexable": true
   },
   "/models/glm-5-3-flash-e8f0d28d/alternatives/": {
-    "fingerprint": "654992e4e1ffd0e6c15ed39d90d2ee91e0c7cf4a85c5e3fd201f1e2c0ab70a7c",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "bbf991a6177775c9d759e5bdf42c92972f2ae8938723238d7c33cdb5f4fb1004",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/inkling/alternatives/": {
-    "fingerprint": "4ed20f528e40cfc72e00e8d8a957c4446ac000c9447e78e4574eb7676b157113",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "f79b1aa47fe1027ef2c7de520acdcf43c047e1693651a7f9533a89f0b4a42972",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/inkling-small/alternatives/": {
-    "fingerprint": "56f0aaaac18125260c1857ce32396e1b5856fef84302a8f274049003d0bce14b",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "2080043f418cf3b1e0f8a740146236fbdbf82693c6ddd16dc5f3b465d120c064",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/l3-8b-lunaris-v1-turbo/alternatives/": {
@@ -344,6 +344,11 @@
     "lastmod": "2026-11-26T12:08:45.133Z",
     "indexable": true
   },
+  "/models/ergo/alternatives/": {
+    "fingerprint": "8cd17e31d44e62592aa8cd0c3e77a5d563161d21e769b7989fddcda46dd7a340",
+    "lastmod": "2026-12-04T19:06:34.872Z",
+    "indexable": true
+  },
   "/models/firefly-gpt-image-2/alternatives/": {
     "fingerprint": "dcf6f6fc955cda7af33a9e7706729c0e419da542a868de1bd1b27c0eaa1d6bba",
     "lastmod": "2026-11-20T16:53:02.605Z",
@@ -400,8 +405,8 @@
     "indexable": true
   },
   "/models/gemini-3-5-flash-lite/alternatives/": {
-    "fingerprint": "8133d8cef5b11e9155296b5028e6973b0024a8fe268b640737875434edced5e4",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "a86d75f80d412f73b388b8e45d80df39533034e87cb2edcff55950a85b8cad72",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-3-5-flash-low/alternatives/": {
@@ -410,13 +415,13 @@
     "indexable": true
   },
   "/models/gemini-3-6-flash/alternatives/": {
-    "fingerprint": "016ac205d46e32ebf1ae963ac2246e441c8f2b328a740da4d099f8b8fcdbac4f",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "5ebc38343bd14baf90e8b0355cc2cbe58cde46d644beddbea214c1794f75021b",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-3-6-flash-high/alternatives/": {
-    "fingerprint": "eed2472b0b628bbe994a55e6c32af8c123b291f64144ed8cd0d3ce95d18ae311",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "aec39547847177ed786670de10179174362b8748756295dc2b58c04349e98d7f",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-3-7-flash/alternatives/": {
@@ -435,23 +440,23 @@
     "indexable": true
   },
   "/models/gemini-4-argon/alternatives/": {
-    "fingerprint": "cc80980f25b321390bb79179a9fd6d8159507f9993c398b68d1cd282dc9f073a",
-    "lastmod": "2026-12-03T09:08:26.195Z",
+    "fingerprint": "d76fdd94f27ab239c958593219a9dc4bb87265a6be37e15d521305fe72e6ed11",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-4-carbon/alternatives/": {
-    "fingerprint": "a3e7eba3ff32a29ee88d5fa1ec5c5a931c7d65a195281afacc0a7f553557588d",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "e63317515e478b231c48482693ee9673f2b9f463af00b9a630089350d471108f",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-4-hydrogen/alternatives/": {
-    "fingerprint": "388df612356e404d718a7d4d3685b8afab11f8502f3ee0b38368aaf5952913d7",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "a6bedac509b1d5872fafcf2ea5326f98dd33a213736402990a213526dc0c389a",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-4-neon/alternatives/": {
-    "fingerprint": "6c450dd99cdda9df898e3b3267279a013bad38271a2a6b4aa98a4d6d2560d205",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "f885bbfd0783de513cf2d8e79ffa61eac69707b8d61df6a20006f651c011732c",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gemini-nano-banana-2-1/alternatives/": {
@@ -499,14 +504,19 @@
     "lastmod": "2026-11-24T10:20:15.509Z",
     "indexable": true
   },
+  "/models/glm-5-4/alternatives/": {
+    "fingerprint": "51243a847902e8a848e60f0c9185e933f2adfff823421cd294d75230f1912ced",
+    "lastmod": "2026-12-04T19:06:34.872Z",
+    "indexable": true
+  },
   "/models/gpt-5-nano/alternatives/": {
     "fingerprint": "e174b3e3131b6b3d36a9672330898e19bd16ce09464c226e25f205d04bafdef5",
     "lastmod": "2026-11-26T16:44:26.975Z",
     "indexable": true
   },
   "/models/gpt-5-3-codex-spark/alternatives/": {
-    "fingerprint": "975b1f4e3398ec95b84d49b5948c39af62ac7cc7f20bde40bd06c9cbc6f3283b",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "9f1ea74bc0d50516efef5fb523b9ad34e0fd9874185136ff7c8c38a8eb390bc8",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gpt-5-4/alternatives/": {
@@ -600,13 +610,13 @@
     "indexable": true
   },
   "/models/gpt-oss/alternatives/": {
-    "fingerprint": "5fcfbd7926bf94c8730a0b45c591354a509e466d500a67bb0e314dde45b5c088",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "b3b13983efbcd3efeb6113ce1bb7ae7fa45ea14a4cefa1f72b90c7f9ea1ab5c9",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gpt-oss-120b/alternatives/": {
-    "fingerprint": "3a1eafe84e0ecb1edb2d0e0b6b6d329586bf60570501b6eeeefae47434900d32",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "f766909aa1271e1c6312f188b794c47325c0527901a413347275e12924ca9a97",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/gpt-oss-20b/alternatives/": {
@@ -620,13 +630,13 @@
     "indexable": true
   },
   "/models/grok-4-5/alternatives/": {
-    "fingerprint": "d35fc53f0db74db957b687554d76348579ff0e57e4f7934ec0b9ed64f5d924da",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "2fd3eec963a9b1309f5f0b99dd9adca0aec2233a7f388e8ed58d8984e995d080",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/grok-4-6/alternatives/": {
-    "fingerprint": "9176a5417c16997e924dc42352dcd1a0d25d5c88997b64c59575f2cfa9064539",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "551370e67c3a6d89a2aeff0a6a96bd1350333393a6c1f5bad1910f617840d60d",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/grok-4-7/alternatives/": {
@@ -644,6 +654,11 @@
     "lastmod": "2026-11-20T16:53:02.605Z",
     "indexable": true
   },
+  "/models/hy4/alternatives/": {
+    "fingerprint": "23b1f484ec46d943f8cc9515f73e08d6c706ff6dc91072228440fee0376bace0",
+    "lastmod": "2026-12-04T19:06:34.872Z",
+    "indexable": true
+  },
   "/models/imagine-1-5/alternatives/": {
     "fingerprint": "a0dda6cc1421da78b8e83b6b315406cbb182ea88151ec8bcc2aa46fb906266bb",
     "lastmod": "2026-11-20T16:53:02.605Z",
@@ -655,13 +670,13 @@
     "indexable": true
   },
   "/models/kimi-k2-7-code/alternatives/": {
-    "fingerprint": "2233d05c529b675f18a2b18095381c837481dc37e2ca93b55ce587bf0d94b863",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "8a1a4601ca7ba455dde860dca28b2a3edc1698db4cff1d04d5dc7e6ca445521f",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/kimi-k3/alternatives/": {
-    "fingerprint": "ce69b49cdc729e44c703be1491a4b3887a5f0918a026476e73b7e2d7ebcaa24f",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "ea4b7b951a0145f58da20092db0fee0abd9f90fee409bcc7f8ceaa854dfff21a",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/kimi-k3-1-pro/alternatives/": {
@@ -700,8 +715,8 @@
     "indexable": true
   },
   "/models/minimax-m2-7/alternatives/": {
-    "fingerprint": "3323e051adfd9bc7cb6bab694fe1704df9a84a4b19768ae65fb30e9efc1a0e73",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "744faf44528df5b4f98df83df68ddaaecd17bb324d6e37ff9701d4494b451842",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/minimax-m3/alternatives/": {
@@ -785,8 +800,8 @@
     "indexable": true
   },
   "/models/thinkingmachines-inkling/alternatives/": {
-    "fingerprint": "86c6770788ae79128252fd540e354a4e1453cc9e865c9ac4ea772611460530cf",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "e1ca5e50667f2d64c75700d210eed24f21f48be9f4937c573e608d78832ec97b",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/models/whisper-large-v3/alternatives/": {
@@ -805,18 +820,18 @@
     "indexable": true
   },
   "/models/features/": {
-    "fingerprint": "f4b4a7a3a67d3b0dd1c1c6e585c89f44885ee1c6309c8f360c3e0f9fcf12b8c5",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "4ff9a2a5518a9e31433de2a389c9a139c81315e99d3ef042abb22558cfc57705",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/integrations/": {
-    "fingerprint": "48bc057bd6bd17cd81eb4f056ebbef24fae4d26bc537f054befa5383b4b4f9ef",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "ab6a4aec5fa7c035a08b50147737109dbc55197c7045bda0d4313fff8f143d6d",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   },
   "/cost-calculator/": {
-    "fingerprint": "30730e2e24d6f8f9155c562662d3e9852945be0fd14933118e7462a2b81264af",
-    "lastmod": "2026-12-04T09:23:01.301Z",
+    "fingerprint": "dca0a8d3396f4138c986db77e12d13be69ffe9a8eac6c3bb015e762442dd8235",
+    "lastmod": "2026-12-04T19:06:34.872Z",
     "indexable": true
   }
 }
