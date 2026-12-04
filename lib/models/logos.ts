@@ -12,7 +12,7 @@ function hasModelToken(id: string, token: string): boolean {
 export function logoDetailsForModelId(modelId: string): ModelLogoAsset | null {
   const id = modelId.toLowerCase();
 
-  if (id === "ergo") return { provider: "Amazon Web Services", lightLogo: "/Amazon_Web_Services_Logo.svg" };
+  if (id === "ergo") return { provider: "Amazon Web Services", lightLogo: "/Amazon_Web_Services_Logo.svg", darkLogo: "/aws-light.svg" };
   if (id.startsWith("gpt-")) return { provider: "OpenAI", lightLogo: "/openai.svg", invert: true };
   if (id.startsWith("firefly-") || id.includes("firefly")) return { provider: "Firefly", lightLogo: "/firefly-preview.png" };
   if (id.startsWith("seedance-") || id.includes("seedance")) return { provider: "Seedance", lightLogo: "/seedance-preview.png" };
