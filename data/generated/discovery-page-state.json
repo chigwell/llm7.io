@@ -1,72 +1,72 @@
 {
   "/models/features/tool-calling/": {
-    "fingerprint": "b715bdbaeaa6e864e7c407c1209731c483cb611fdd68b0f81477e937af7e2f7b",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "07e91bffdf1fb5c204fa1cba6161776608df21d630364f8e4cd40ef27ebffa96",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/features/vision/": {
-    "fingerprint": "068f4a30162f277b039200325148583ae00f7ba194ed56fb91247b297bb5e7d1",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "37b571db9af5c853803282aa56ebe242a2d6c00b53412a52ddd226b574161216",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/features/long-context/": {
-    "fingerprint": "f3156fb5c27ac0d5accdeba3351c2eee27c41e0c3516269b7419b77578a9d26b",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "677a8fa363980e8b0f350868acdd6cb1f5a06d08f612b0341c75d6700fa9edc7",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/features/json-mode/": {
-    "fingerprint": "1e1ac1d6a3cf3cf6507057c7ec8e84bef9e54e90545c6a87124eda561c1a692a",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "fa06bb7dc18999143453137c4fcefb2ac8856bff181396f821ae14f2613c5532",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/features/streaming/": {
-    "fingerprint": "16d7b892b345873890b45015849424d1ab07eac91865bc7e8b72e82319e302ab",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "ed216f9110af5eaf12aee3046f1d9a58a4c0f61e270de17842dddb9f15b75664",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/features/reasoning/": {
-    "fingerprint": "a300108eabce848551b9e34820350b78b9df8ba2d4634abc708361c0f5f64270",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "70cda6a5eb01cacf59d7f8c5ee9644a752b6f2e904e183b7919d0f605b66e31c",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/integrations/hermes-agent/": {
-    "fingerprint": "e65e57311d0c8063ea213abaeed9b32fff52d5ea307d6a9408431c2230124576",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "313f812e2a5f56dc1cc05ecede52dd4fcadc63db4704d0806bc44bf22985e777",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/integrations/openclaw/": {
-    "fingerprint": "42c9367914f2c11556742095837604825e7d1443dee8f03f0575805d81e4be09",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "f1ce129ef2a379d0b4ef78657cefe7bd17f05a7c04b1f35eb835a9e63f766227",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/integrations/n8n/": {
-    "fingerprint": "bd16cc032ef7e09be0b33ceda8ca4026e345769db049e56ea6f539026efc984c",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "75275e681f25aec3a221a1eefbb235388bc763d41910bb10a5bad309fab95155",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/integrations/langchain/": {
-    "fingerprint": "9233d0194f36e7c74321ab6556f3e66fd345166795d59ed59d6b2f0c10eea401",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "a2d805438bd8c8d2513b49e1a53cd278c9f32b0ee538c59486de85757e95168f",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/integrations/vercel-ai-sdk/": {
-    "fingerprint": "8f997d71ba808a5be44f76e212b88e00bcef66d2d647865dbe58ddfc13ae7756",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "0c210d619cd7903437ac8140ec944b245d0739d5caef7f5c2acbb159812650a3",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/cost-calculator/customer-support/": {
-    "fingerprint": "78ca180a26332a76c977886b63a5cfbf218396df166343b708ae42dd59400bcd",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "9f44b53c0532a25c7b12a090b04a645fb2605aae001265af04f7d742254617f2",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/cost-calculator/document-processing/": {
-    "fingerprint": "d6929e03b30f4341bacf239aa281de498b18a05d09070ef8cf15e2ab83d81509",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "153007f97b65755aded6bb1d9a32275bf371863f929738b62d680979e10fe5e5",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/cost-calculator/json-extraction/": {
-    "fingerprint": "e700a5d8ad230d004350350205821ce2dde6842a8ccc6cce547ba118baeef38d",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "971c28f44bcb333ff8029baf394f7580fab4f1f8b3171c485f57dcee4955ea8b",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/bytedance-seed-2-0-mini/alternatives/": {
@@ -345,13 +345,13 @@
     "indexable": true
   },
   "/models/deepseek-v4-1-flash-eb1394ac/alternatives/": {
-    "fingerprint": "182af566bbb42d26344db760d606f45f22451dd5506753c95ffc136507e1b13e",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "5dd34a6ae60449de4752b028bbe600c881ff0ba14d828eaac077f1255942714d",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/models/deepseek-v4-1-flash-1017/alternatives/": {
-    "fingerprint": "f832ba4a7b7b4b0e631a1d4f9cd9eae641a8eaccdd2fae96c6bb351c69bc7a19",
-    "lastmod": "2026-12-14T16:13:31.353Z",
+    "fingerprint": "82fbd4c46d21ed0b31f30a3c800346d670e0f780cdbe827e5f8f35a54c9e758a",
+    "lastmod": "2026-12-19T21:14:28.297Z",
     "indexable": true
   },
   "/models/deepseek-v4-1-flash-uncensored/alternatives/": {
@@ -840,18 +840,18 @@
     "indexable": true
   },
   "/models/features/": {
-    "fingerprint": "3ac2c8a73d65479603c980d5218d569ea7d7bef17714d6ccb384bdca59967579",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "d0f5a4110705d8964ba3fd56fe539d699c4812af259172e563ad0bdba7cdae6b",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/integrations/": {
-    "fingerprint": "f9704039044a68be3fac7aab189724d62dd6d1498b4e27c2c89cc1bd0740311a",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "05e2672894ea01eb1bf365c860455d5e6b6233af23e73c1975695ec077c0cc8e",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   },
   "/cost-calculator/": {
-    "fingerprint": "26887fd2457836573a13ac889ce8a2b0e71c1b01e0a7af07037b90bfc29aded2",
-    "lastmod": "2026-12-18T20:00:18.454Z",
+    "fingerprint": "265c8520fc1be82c05451b48e54bee1262be28f258d77d8a5c7b8f172e0c6cdf",
+    "lastmod": "2026-12-20T14:37:01.915Z",
     "indexable": true
   }
 }
