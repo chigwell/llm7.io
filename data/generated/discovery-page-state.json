@@ -1,7 +1,7 @@
 {
   "/models/features/tool-calling/": {
-    "fingerprint": "a0cdaf2947f3ec01cc8d73c4e470eb80a297d20b486da49def794ae5052e5708",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "7b0bcf49b93c0a68b51d8caa3d89bcc8b980065eb668f680e7483b028423a437",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/models/features/vision/": {
@@ -10,8 +10,8 @@
     "indexable": true
   },
   "/models/features/long-context/": {
-    "fingerprint": "e7adc16b5de6f156188ee161a17046ba5fbd95fd447a168c78709a0cc6918210",
-    "lastmod": "2026-12-25T13:02:32.315Z",
+    "fingerprint": "f763759e2b208ede54455653614a182e9ba2b921633f0e783782e8073ff5f304",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/models/features/json-mode/": {
@@ -20,48 +20,48 @@
     "indexable": true
   },
   "/models/features/streaming/": {
-    "fingerprint": "60cc348f312fc0ca32939b7b917a3f82bf8c4dda2289fddac93e6956d2f29337",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "daf1434437d6cb8fcb394197a68d9c9178eb106c52a8dddc3012f676d9a8525e",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/models/features/reasoning/": {
-    "fingerprint": "0f868914fde1aa21724c5d20e0fa4c0b6c3a7a7796b9dd615d62f2c407a66d70",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "d2a47eb64e9fc94c934fcc4b08a714f709612ebbe5889b1c9e162bb5ce862196",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/integrations/hermes-agent/": {
-    "fingerprint": "90950434ec7841779bd42fb5613ddb4dfce48324c72f136eb3317f8d27154eea",
-    "lastmod": "2026-12-25T13:02:32.315Z",
+    "fingerprint": "3f4afb6e94a90d1639b08d6a6aad2db52e8d20dd8e1f848adb994f468277c8cb",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/integrations/openclaw/": {
-    "fingerprint": "f24cd315bdabf34666bb07359092d220b37144e502ba78c0f01dd7eff117ff17",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "2600c9f48868bb28118ce140da32572cb46a9cc60844b54537567b9140d44113",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/integrations/n8n/": {
-    "fingerprint": "fb4761e69674d17410ad84ee7b3ead966b1e9add46b055000b0eadb71ef513d1",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "582c4bcca11d008c7c8c5efe68bf4f350fdd01f8c96734e88b5e748c06c488d4",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/integrations/langchain/": {
-    "fingerprint": "a874bc14167578f5c3ee9130b08d3b3497f15d9fc589a63d926f9c95d3da4ab5",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "dc982de8843054a9ad950df4a32506aa9f7642ba0d68cb044207bff0026d5969",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/integrations/vercel-ai-sdk/": {
-    "fingerprint": "58eebd9007a5ece758f6a19badfca30e583548cf1c67dc6f4e5a1caaf8e197a7",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "fd3e518a8fa5a5f918134af997ce39e4be4251876871454ff878d979c4514845",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/cost-calculator/customer-support/": {
-    "fingerprint": "10e160009939fd71d2422fa2a88e365072b72ab46fce42806cccda19723eb0f5",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "2e77c4bf56d599e8d3c119a91410c0221545a54b2780c3eb479b06ac8221c227",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/cost-calculator/document-processing/": {
-    "fingerprint": "a99b9d5246bfc6eb8dc32fcb6bf310f37319c3b4f7faf8b1b941fb16e77e277d",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "a7fc5815efa5d86334177d2b0e4254ac78a009bfb5385045322b1b0a5caaabd3",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/cost-calculator/json-extraction/": {
@@ -85,8 +85,8 @@
     "indexable": true
   },
   "/models/glm-5-3-flash-e8f0d28d/alternatives/": {
-    "fingerprint": "aed2b63fd0f2217b94e927a4569100d76db09e9d48015b628c59762c2139f20a",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "8f790af3e6adb0d5fdb236193e79bc2c546ae578dba94898dfaa8b08598007fc",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/models/inkling/alternatives/": {
@@ -635,8 +635,8 @@
     "indexable": true
   },
   "/models/gpt-oss-120b/alternatives/": {
-    "fingerprint": "9f425a03a51f94674c3423966eaa843f3981fe235cd8e540e2f005a1da1d96a1",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "76709c7d9dee82a287533e9daae4e084645dea951e1d390e2c5259833c577efb",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/models/gpt-oss-20b/alternatives/": {
@@ -695,8 +695,8 @@
     "indexable": true
   },
   "/models/kimi-k3/alternatives/": {
-    "fingerprint": "b82ca1ff32e56c2d482de055c1f15167ca4a77e3c87fe392da61da45c4a96931",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "7d2fb4207eb242ec742b193dee87a948609f8808506232a99aec30ef71472826",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/models/kimi-k3-1-pro/alternatives/": {
@@ -840,18 +840,18 @@
     "indexable": true
   },
   "/models/features/": {
-    "fingerprint": "6e88eb536266e9603872f1dfd850bce2259c075686fa94548614dcb2834eebda",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "387b14d015510ff55a3f6a6e5c1e2296351312e1467f5cb125ca72b41e4e9b8b",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/integrations/": {
-    "fingerprint": "2611e1b5e0c7eaa7e3be55e606886265b64b64d3946dd1f9a57a78f0766f62fd",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "1dc6ffa031917b13b594a772f7dd26b836ba95fb32fa1c80aaa3263557a35b55",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   },
   "/cost-calculator/": {
-    "fingerprint": "dec6549a61784c98d0aadf756a683127616bba21a2948d011cf4bfda6d3c8a7f",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "9d14bae1fb48a32e3f02e779be74153503093d1b238d715ee7989906b6046ef5",
+    "lastmod": "2026-12-27T09:49:07.571Z",
     "indexable": true
   }
 }
