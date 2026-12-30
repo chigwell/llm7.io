@@ -5,6 +5,7 @@ import { useLivePrices } from "@/hooks/use-llm7-models";
 import { PricingStatus } from "./LiveModelPricing.client";
 import { parseTokenPricingUnit } from "@/lib/models/format";
 import { modelTypeLabel } from "@/lib/models/model-types";
+import { compareCatalogueValues } from "@/lib/models/catalogue-sort";
 
 const filters = [
   ["type", "Model type", ["chat", "systemone", "image", "video", "audio_to_text"]], ["tier", "Tier", []], ["status", "Status", ["active", "retired"]], ["input", "Input modality", ["text", "json", "image", "audio"]], ["output", "Output modality", ["text", "json", "image", "video"]],
@@ -43,7 +44,7 @@ export default function ModelCatalogueControls({ tiers }: { tiers: string[] }) {
         const a = currentPrice(left), b = currentPrice(right);
         return (a === b ? 0 : a < b ? -1 : 1) || (left.dataset.name ?? "").localeCompare(right.dataset.name ?? "");
       }
-      return (left.dataset[sortOrder] ?? "").localeCompare(right.dataset[sortOrder] ?? "", undefined, { numeric: true });
+      return compareCatalogueValues(left.dataset, right.dataset, sortOrder);
     });
     cards.forEach(card => container.appendChild(card));
   }, [sortOrder, prices]);
