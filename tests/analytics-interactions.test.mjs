@@ -111,3 +111,49 @@ test("demo success and failure emit model/outcome/buckets, never input, output, 
   assert.equal(hook.status, "error");
   assert.deepEqual(events.at(-1), ["demo_result", { model: "fast", outcome: "failure", latency_bucket: "under_1s" }]);
 });
+
+test("demo ignores repeated form submissions while a request is pending", async t => {
+  const root = dom(t), pending = [], events = [], timers = [];
+  const setInterval = globalThis.setInterval;
+  // Clean up every interval even if a regression starts more than one.
+  t.mock.method(globalThis, "setInterval", (...args) => {
+    const timer = setInterval(...args);
+    timers.push(timer);
+    return timer;
+  });
+  t.after(() => timers.forEach(timer => clearInterval(timer)));
+  t.mock.method(api, "track", (event) => events.push(event));
+  const request = t.mock.method(chat, "requestChat", () =>
+    new Promise(resolve => pending.push(resolve)));
+  let hook;
+  function Demo() {
+    hook = useChatGeneration({ text: "hello", model: "fast", apiToken: null, getCookie: () => "", fetchApiToken: async () => null });
+    return React.createElement("form", { onSubmit: hook.handleSubmit },
+      React.createElement("button", { type: "submit", disabled: hook.status === "submitted" }, "Send"));
+  }
+  await act(async () => root.render(React.createElement(Demo)));
+  const form = document.querySelector("form");
+  try {
+    await act(async () => {
+      form.requestSubmit();
+      form.requestSubmit();
+    });
+    assert.equal(hook.status, "submitted");
+    assert.equal(form.querySelector("button").disabled, true);
+    await act(async () => form.requestSubmit());
+    assert.equal(request.mock.callCount(), 1);
+    assert.deepEqual(events, ["demo_submitted"]);
+  } finally {
+    await act(async () => pending.splice(0).forEach(resolve => resolve("reply")));
+  }
+
+  assert.equal(hook.status, "ready");
+  assert.equal(hook.response, "reply");
+  try {
+    await act(async () => form.requestSubmit());
+    assert.equal(request.mock.callCount(), 2);
+  } finally {
+    await act(async () => pending.splice(0).forEach(resolve => resolve("next reply")));
+  }
+  assert.equal(hook.response, "next reply");
+});
