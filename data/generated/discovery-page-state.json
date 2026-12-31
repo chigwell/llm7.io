@@ -1,82 +1,82 @@
 {
   "/models/features/tool-calling/": {
-    "fingerprint": "7b0bcf49b93c0a68b51d8caa3d89bcc8b980065eb668f680e7483b028423a437",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "2f63f31788d4e6816ecda0a2ada224566bdfecc9de7df03375bedffbaa0451e6",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/features/vision/": {
-    "fingerprint": "63ed33d322a3c027bf9dca29e7175bf2b306f02aebd39453bf4aa778a0ec09a9",
-    "lastmod": "2026-12-25T15:45:29.316Z",
+    "fingerprint": "dd38f8106cac0417e126d3dc497ff3fbfc62e2a945e87253849c1a22941ab4da",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/features/long-context/": {
-    "fingerprint": "f763759e2b208ede54455653614a182e9ba2b921633f0e783782e8073ff5f304",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "7d740f12b8a666b227531de77314381cdca74e1cfd63a34e89fd8cb524cf59c9",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/features/json-mode/": {
-    "fingerprint": "ac7a288560e21c37af7d91170b5a9bfb474f035c3d839588d488144f02ddd8b7",
-    "lastmod": "2026-12-25T13:02:32.315Z",
+    "fingerprint": "b7427565734fd5b9008f908063d81ead1bc3d27bd7b964543e6c08844ccae147",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/features/streaming/": {
-    "fingerprint": "daf1434437d6cb8fcb394197a68d9c9178eb106c52a8dddc3012f676d9a8525e",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "afde303f335cf28aad83b1587b2bcc60e825e73a94d5c431ccc9abef4933b1f0",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/features/reasoning/": {
-    "fingerprint": "d2a47eb64e9fc94c934fcc4b08a714f709612ebbe5889b1c9e162bb5ce862196",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "95bc5e2401a9f74bddee96fe3e5fcf3927995d79c82efd8330843778b348dc98",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/integrations/hermes-agent/": {
-    "fingerprint": "3f4afb6e94a90d1639b08d6a6aad2db52e8d20dd8e1f848adb994f468277c8cb",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "284f2e9240196aeaa7e394a7510155819efec2c131afcadaa5e0615be047a2cd",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/integrations/openclaw/": {
-    "fingerprint": "2600c9f48868bb28118ce140da32572cb46a9cc60844b54537567b9140d44113",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "e1dfe3fb09e52aa1e426b28e3ee3b285962f7b42cd400a0cb1167ac768247233",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/integrations/n8n/": {
-    "fingerprint": "582c4bcca11d008c7c8c5efe68bf4f350fdd01f8c96734e88b5e748c06c488d4",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "da0e1a9ef83772930d2aed8821a7ec1a232a5cf82f3c85bad9be3ec0c755e010",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/integrations/langchain/": {
-    "fingerprint": "dc982de8843054a9ad950df4a32506aa9f7642ba0d68cb044207bff0026d5969",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "70091cb2f6d717281e91a69fe46ee6a120b34f079f0feba0d02c572556800e4c",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/integrations/vercel-ai-sdk/": {
-    "fingerprint": "fd3e518a8fa5a5f918134af997ce39e4be4251876871454ff878d979c4514845",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "0660aeb135998da3295e4b5a137baa7051a700407b87c7adbb8db6feb8eca494",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/cost-calculator/customer-support/": {
-    "fingerprint": "2e77c4bf56d599e8d3c119a91410c0221545a54b2780c3eb479b06ac8221c227",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "ae678afc451274f809e42253ee85b167552d42a1ee99ce2fc3405d0e7bcfb986",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/cost-calculator/document-processing/": {
-    "fingerprint": "a7fc5815efa5d86334177d2b0e4254ac78a009bfb5385045322b1b0a5caaabd3",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "1dc3f2b390f6f63ff69521ac2594c8b5ee30b8310862757746876003908d48a7",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/cost-calculator/json-extraction/": {
-    "fingerprint": "14d0b1718885d6a2a183c83cd7c03437c4fe51b31fe977406393a72af80a97c4",
-    "lastmod": "2026-12-25T13:02:32.315Z",
+    "fingerprint": "e0ac38bf5035ade349b18a8580cafd51b51a62c6c63346922ef8d15fff0b44a7",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/bytedance-seed-2-0-mini/alternatives/": {
-    "fingerprint": "653389a41421ee83e8920899dadae1dbf82f76f1395fa59060f6d5a23c71ca6b",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "fbaf3528e270aa79d1a2f183de171af3fefc39e633ccbe945a32a48cd992fa89",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/deepseek-v4-flash-0731-d2d1a591/alternatives/": {
-    "fingerprint": "bf9802ae317ade95455e3c27b4c3d5f021bfbbbd6fb844de44fbad326a500bba",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "241d341b701bab37315903f88d6d0ae7c1153b3ffa70a1b833a17d7e27368150",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/deepseek-v4-1-flash/alternatives/": {
@@ -85,18 +85,18 @@
     "indexable": true
   },
   "/models/glm-5-3-flash-e8f0d28d/alternatives/": {
-    "fingerprint": "8f790af3e6adb0d5fdb236193e79bc2c546ae578dba94898dfaa8b08598007fc",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "9dc4cd18d177eff0572ef136c26662c2f7c5adb7237ddc2f3bc44d3613310191",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/inkling/alternatives/": {
-    "fingerprint": "87de1594722c8f0d73fae1b91facf00106f75db5956638da17598a94e0320643",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "13e1cf7ff802e195a2f0c9a1915ce5a4cdca47d0cf813d71a8ebbc2fd6265ff1",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/inkling-small/alternatives/": {
-    "fingerprint": "73aa112157ee8dad0fc6ca276f8044915c68ccb36e89fa50e2fdc97b42d4f7b3",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "00a4194fb70ff00128144ab0e2474296a1341b26657ac5f1332f3c9ec66b90cf",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/l3-8b-lunaris-v1-turbo/alternatives/": {
@@ -140,8 +140,8 @@
     "indexable": true
   },
   "/models/xiaomimimo-mimo-v2-5/alternatives/": {
-    "fingerprint": "14178c5ca30481c61384f042a214eacc673bc001df766fd58e23fb6af71d45e2",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "a9cdef20ed88f5450fb049a49d4f0f2e474e2c0b44e4df576b6eeb521d87a49a",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/xiaomimimo-mimo-v2-5-pro/alternatives/": {
@@ -225,8 +225,8 @@
     "indexable": true
   },
   "/models/claude-haiku-4-5/alternatives/": {
-    "fingerprint": "e59fb6dc5fb627e0e469695f8d40468d68e8ee3108658d7aeca766664f40da09",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "44de7a9c7042d5c056fc96493c8e0a410e207998fbac9cd72cd8a8e2691bc651",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/claude-haiku-5-5/alternatives/": {
@@ -270,28 +270,28 @@
     "indexable": true
   },
   "/models/codestral-latest/alternatives/": {
-    "fingerprint": "f834fe86b5f396e7014f3cbc11d0d9813891564a34c45046d1fa4065f9760e0f",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "85e5dc7fc8e15cb9d1ee42bfaefb8fd34dc249db485ca69c80dd1908a5a56f4a",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/codex-gpt-5-6-sol/alternatives/": {
-    "fingerprint": "5a48d39e244597fd4168546cf3246997eec5a8fa9579bc50031562de2ef19c84",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "b7c5e3d0f085a683a2815c582f77aa1a3e1d367c154f742e1938f229266bebe2",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/codex-gpt-5-6-terra/alternatives/": {
-    "fingerprint": "a098e10b6d44280dffc12901864c6874cb96749c06be00a1d01ee554ad62b54a",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "234c6c6b2fcc27ff1fe574dbae8a94ccbaf2e8f2a763cb14bafceac855391a5c",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/codex-gpt-6-astra/alternatives/": {
-    "fingerprint": "20524b9def3995b90afafaaf56249b6d5809e8cb9ec82419144ab0e5613f8185",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "128bbf363520a30f37c7a5faa6552be30d05a91ea1fa8ac78e1faa57f1cb0a3c",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/codex-gpt-6-1-terra/alternatives/": {
-    "fingerprint": "b5c0052907e65f90254b675277f3cc8027e582305dce5fc63327f43c7dcc75d9",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "5d7e54690ef7cc8a1b4a3f03421b3cca460027f6bdd62e18c2d6397b22c5dff1",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/dark-beast-krea2/alternatives/": {
@@ -410,8 +410,8 @@
     "indexable": true
   },
   "/models/gemini-3-1-flash-lite/alternatives/": {
-    "fingerprint": "a5355a74d1d970691974fad94aa1f084b9402fb47b7461848e7275839a658986",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "aa1d4c02758d8943cbc57fbd27fb3f08a5760c6d06b65176dacc8dd1b2d7e137",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gemini-3-1-pro/alternatives/": {
@@ -420,8 +420,8 @@
     "indexable": true
   },
   "/models/gemini-3-5-flash-lite/alternatives/": {
-    "fingerprint": "d5c50c78763c1305ba9e9796d85f26921f531215abf0c8ceaf5a62e27b716581",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "2496ea28a1f8c978642c0f8bf0b67e37d7e15e3f8e57fd1c9bda9c7968196284",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gemini-3-5-flash-low/alternatives/": {
@@ -430,8 +430,8 @@
     "indexable": true
   },
   "/models/gemini-3-6-flash/alternatives/": {
-    "fingerprint": "0bfa28a23a5825ef0015bfba33686437f93edf1fd4c048ae58001285bcd466ec",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "9fdd5632ef65d61e176c921b5fd586ebd7749882f80e83a9f3fc09b731ab9da1",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gemini-3-6-flash-high/alternatives/": {
@@ -480,18 +480,18 @@
     "indexable": true
   },
   "/models/gemma-3-27b/alternatives/": {
-    "fingerprint": "bcb9492f5f26a1c5560b7540947f632000dfa9dd08bad80284b599707b9f08a0",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "2baaff24adab1f5295d8bd191e9f00db97b43e81d5df5f91fcf62868e7496fad",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gemma-4-uncensored/alternatives/": {
-    "fingerprint": "74d65d9f2a331bf44a8deff22e11ae30251be657b6ca4ea3e02376f70fdae24b",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "baae006366943a3e3f1b75962d8ae60b6a51ff5a35e85d5dbaa2828e1ca071d9",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gemma4-31b/alternatives/": {
-    "fingerprint": "3ed04c72eebc7de1f8a964405b0cdcc1fd3e2e42ddce50f497474dafb2f23402",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "7e891b42143507720d5e92dbc6975d4a519e54431ccb9b8bfde1e4acde2b1d08",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/glm-5-3-flash-uncensored/alternatives/": {
@@ -525,13 +525,13 @@
     "indexable": true
   },
   "/models/gpt-5-nano/alternatives/": {
-    "fingerprint": "57974c10d0a2b7b9a164c10aaf3fecab02b5bba98b6d9067f43cd70ac0325bd6",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "46a8cef0715d2a1c0eae7b3af6bde2cdc385810bcc8a5183f29003e227951141",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gpt-5-3-codex-spark/alternatives/": {
-    "fingerprint": "3a92baf6dd362c86820bbce7d4882c7d9ca125babccca2d40db5e774f6674627",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "7215559de28ff69cf9f7f40b849d1173740f4f7f13187613e406f0eb4d82e1e7",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gpt-5-4/alternatives/": {
@@ -540,8 +540,8 @@
     "indexable": true
   },
   "/models/gpt-5-4-mini/alternatives/": {
-    "fingerprint": "582afdb3571af4a719b5c35585d705937a0aec8a1cc9290a094f7ed4cd77a6f7",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "0c2cefd4a0260d8ac7cda4180312ce7e7b69547284004e546825a16f27e386c4",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gpt-5-5/alternatives/": {
@@ -560,8 +560,8 @@
     "indexable": true
   },
   "/models/gpt-5-6-sol/alternatives/": {
-    "fingerprint": "ea4ce5f8132e71f23b963a0ad908ef2d08f487055c896addee0aff80d1682870",
-    "lastmod": "2026-12-12T19:36:35.113Z",
+    "fingerprint": "7b54c924611d8fca82b5bdcbb91a3515c7a2ba71725352fe14ff2b9a7f20bb2d",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gpt-5-6-terra/alternatives/": {
@@ -630,18 +630,18 @@
     "indexable": true
   },
   "/models/gpt-oss/alternatives/": {
-    "fingerprint": "8689ae40d59340faf01bc62524d5865ab8b46c76bb00bf43d7e4e9f5530912f6",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "2df8736d78e618146ce508611f20c2cfd8c6e418142898ca4b252ca245d5c26a",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gpt-oss-120b/alternatives/": {
-    "fingerprint": "76709c7d9dee82a287533e9daae4e084645dea951e1d390e2c5259833c577efb",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "fb89fa10d728e489618197482a86c016de87fbc6aefca7527a8b01f9af32fee1",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/gpt-oss-20b/alternatives/": {
-    "fingerprint": "c843a594fbeabc256ae847fd16b81b63378c58ec6187534081f52485400b3d42",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "3b575d1c25efe29554d8c8e13c7e1cc87721df7476bfaea3cc7530d9e73751fc",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/grok-3-mini/alternatives/": {
@@ -650,13 +650,13 @@
     "indexable": true
   },
   "/models/grok-4-5/alternatives/": {
-    "fingerprint": "af418ae9814091a2f74121782275a32825a13732d3281ab5ba42cbb7b988bc2d",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "9dd9ef12d64596efb5e87653749264e5bd9d07ff154589ea0f35ac8116237d0e",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/grok-4-6/alternatives/": {
-    "fingerprint": "2e037d247ee5334e48cf043a3d9cd25fa6c6d6595d68b4384f4a5a85eaa531a6",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "17a5c5ee61a63bf3173a7baf71fc01e266750c239b5524b584bc83d837ec69c2",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/grok-4-7/alternatives/": {
@@ -685,18 +685,18 @@
     "indexable": true
   },
   "/models/kimi-k2-6/alternatives/": {
-    "fingerprint": "7c526ef5c2cc94df6ebdf0ddfc62e21e42d2ca8ddd6767a66431bdfb7041712d",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "6dc5944debf15fcfbb273957186c6deb8118f87ad35c7ac734107b26c9e92e34",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/kimi-k2-7-code/alternatives/": {
-    "fingerprint": "bce8b737524598102d4095864934a0d2ea02534656b1ab27aa1d4314c29f0706",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "78c8687bb3836ee1924ff8047bd1bc4333c253fcc42e6c0e1166b269d7fc85c7",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/kimi-k3/alternatives/": {
-    "fingerprint": "7d2fb4207eb242ec742b193dee87a948609f8808506232a99aec30ef71472826",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "7c8e59ff6bf29d233ec78919678858bc58da2331db44b14ec65c0b4f8be77fe0",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/kimi-k3-1-pro/alternatives/": {
@@ -710,8 +710,8 @@
     "indexable": true
   },
   "/models/meta-llama-3-1-8b-instruct-turbo/alternatives/": {
-    "fingerprint": "7d25dc9fdd2fcf9fe9831ff17c46e6fa720508a5d98dcd96fe684848cef3b177",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "1bafaf850780a353582ba0d42604632d28096026e5c3518120c12019269ef6c6",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/meta-llama-meta-llama-3-1-8b-instruct-turbo/alternatives/": {
@@ -735,13 +735,13 @@
     "indexable": true
   },
   "/models/minimax-m2-7/alternatives/": {
-    "fingerprint": "9a612f2c1cf6166a42c1621f0b45dd46cccf4d5f1edd29c90a62490a9cd6087f",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "d470b7682f0852168373b1e678d6007f14f93f9a2879a943f409516c8a5f9604",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/minimax-m3/alternatives/": {
-    "fingerprint": "dc4821ae061d19308ca51b313002f021052f990bb0fe5d5884a1530f8403f187",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "8ee9c410e75ffc6d9519faad23558beb8e23ed42d6875436764a0b43c334bac3",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/minimax-m3-1-flash/alternatives/": {
@@ -750,8 +750,8 @@
     "indexable": true
   },
   "/models/mistral-nemo-instruct-2407/alternatives/": {
-    "fingerprint": "f4c3b77545b37bdf2c0925d98014d2f02e6e5f2a2d386ef87cdb507f9d42c7f6",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "e55ec1b4d6111aba56ada227495e6e41c562e96479db2ac18a54b8f3d07d2a2d",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/mistral-small-24b-instruct-2501/alternatives/": {
@@ -760,8 +760,8 @@
     "indexable": true
   },
   "/models/mistral-large-3-675b/alternatives/": {
-    "fingerprint": "392c5815692be92f64f09f439059346557d7e8aba11ddfd98e0c782c842bbabe",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "eeaff2c89275e107e0c727d5cb4a9a0633163dee0bbd35833a9129e53eaf5917",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/mistralai-mistral-nemo-instruct-2407/alternatives/": {
@@ -815,13 +815,13 @@
     "indexable": true
   },
   "/models/seed-2-0-mini/alternatives/": {
-    "fingerprint": "04fe260cd47d11c1b734e1e4e5cba62d6c8ba1d7c4e7999b7f45299c0df1becc",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "8947d32007a2273c3785f218345ca3a2a06d7b936d9148874e6a130c5c31ed98",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/thinkingmachines-inkling/alternatives/": {
-    "fingerprint": "662f3eaa0126a1c623ff12c803aa2651bed840e0c3d8805937ad897ce3e6a422",
-    "lastmod": "2026-12-24T20:22:25.472Z",
+    "fingerprint": "9430dd4cbe8d6eb24f7932f6bcc0e9dcd7990665532ef8e0e93ebfff0c60a979",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/models/whisper-large-v3/alternatives/": {
@@ -840,18 +840,18 @@
     "indexable": true
   },
   "/models/features/": {
-    "fingerprint": "387b14d015510ff55a3f6a6e5c1e2296351312e1467f5cb125ca72b41e4e9b8b",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "36c4ad1adb7daf13dca158bf2b6b423deeeaf85966c8a637757f73dfafb16469",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/integrations/": {
-    "fingerprint": "1dc6ffa031917b13b594a772f7dd26b836ba95fb32fa1c80aaa3263557a35b55",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "2680813ee11857424fd2ca20fd4a8b3683234cee48eb3a97320e53a1a8741473",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   },
   "/cost-calculator/": {
-    "fingerprint": "9d14bae1fb48a32e3f02e779be74153503093d1b238d715ee7989906b6046ef5",
-    "lastmod": "2026-12-27T09:49:07.571Z",
+    "fingerprint": "d1d0670a370aa27c47136e630f4bb168e811dadfd56083e1afc0af024f8f8447",
+    "lastmod": "2026-12-31T12:29:17.411Z",
     "indexable": true
   }
 }
