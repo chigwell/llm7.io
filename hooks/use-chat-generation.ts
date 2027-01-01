@@ -2,6 +2,7 @@
 import { latencyBucket, track } from "@/lib/analytics";
 import { useRef, useState, type FormEventHandler } from "react";
 import { requestChat, type ChatRequest } from "@/lib/chat/request";
+import { runGenerationOnce } from "@/lib/generation-guard";
 
 export function useChatGeneration({
   text,
@@ -19,6 +20,7 @@ export function useChatGeneration({
   const [elapsedTime, setElapsedTime] = useState<number>(0);
   const [showResponse, setShowResponse] = useState<boolean>(false);
   const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const generationInFlight = useRef(false);
 
   // Timer functions
   const startTimer = () => {
@@ -34,9 +36,7 @@ export function useChatGeneration({
     setElapsedTime(0);
   };
 
-  const handleSubmit: FormEventHandler<HTMLFormElement> = async (e) => {
-    e.preventDefault();
-    if (!text.trim()) return;
+  const generate = async () => {
     const startedAt = Date.now();
     track("demo_submitted", { model });
 
@@ -69,6 +69,12 @@ export function useChatGeneration({
     } finally {
       stopTimer();
     }
+  };
+
+  const handleSubmit: FormEventHandler<HTMLFormElement> = async (e) => {
+    e.preventDefault();
+    if (!text.trim()) return;
+    await runGenerationOnce(generationInFlight, generate);
   };
 
   return { status, response, error, elapsedTime, showResponse, handleSubmit };

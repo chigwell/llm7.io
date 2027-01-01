@@ -31,6 +31,7 @@ import {
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
+import { runGenerationOnce } from "@/lib/generation-guard";
 import { type FormEventHandler } from "react";
 import { motion, TargetAndTransition } from "framer-motion";
 import Skeleton, { SkeletonTheme } from 'react-loading-skeleton';
@@ -435,6 +436,7 @@ export default function ImageGenerationInput() {
   const [elapsedTime, setElapsedTime] = useState<number>(0);
   const [showImage, setShowImage] = useState<boolean>(false);
   const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const generationInFlight = useRef(false);
   const getCookie = useCallback((name: string) => {
     if (typeof document === "undefined") return "";
     const value = `; ${document.cookie}`;
@@ -472,10 +474,7 @@ export default function ImageGenerationInput() {
       }
     }
 
-  const handleSubmit: FormEventHandler<HTMLFormElement> = async (e) => {
-      e.preventDefault();
-      if (!prompt.trim()) return;
-
+  const generate = async () => {
       setStatus("submitted");
       setError(null);
       setImageUrl("");
@@ -542,6 +541,12 @@ export default function ImageGenerationInput() {
         stopTimer();
       }
     };
+
+  const handleSubmit: FormEventHandler<HTMLFormElement> = async (e) => {
+    e.preventDefault();
+    if (!prompt.trim()) return;
+    await runGenerationOnce(generationInFlight, generate);
+  };
 
   const handleDownloadImage = () => {
     if (!imageUrl) return;
